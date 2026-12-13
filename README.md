@@ -43,6 +43,7 @@ We would like to thank the following people for their contributions in translati
 | Greek                 | @KonVetsos                                      |
 | Hungarian             | @RedyAu                                         |
 | Indonesian            | @Antonomasia, @Amrsatrio                        |
+| Italian               | @IngRaffaeleMineo                               |
 | Japanese              | @creeper-0910, @reindex-ot, @Rukoto, @Amrsatrio |
 | Korean                | @MuscularPuky                                   |
 | Lithuanian            | @Kass401                                        |
