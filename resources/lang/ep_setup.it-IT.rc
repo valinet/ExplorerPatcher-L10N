@@ -1,0 +1,15 @@
+﻿#include "resources/resource.h"
+#include "winres.h"
+
+LANGUAGE LANG_ITALIAN, SUBLANG_ITALIAN
+
+STRINGTABLE
+BEGIN
+    IDS_SETUP_UNSUPPORTED_ARCH  "Sui dispositivi %1$s, esegui il programma di installazione nella versione %1$s. Questo programma di installazione è destinato solo ai dispositivi %2$s."
+    IDS_SETUP_UNINSTALL_PROMPT  "Vuoi rimuovere ExplorerPatcher da questo PC?"
+    IDS_SETUP_INSTALL_LOGOFF    "Per installare ExplorerPatcher, verrai disconnesso automaticamente da Windows. ExplorerPatcher sarà pronto al prossimo accesso.\n\nVuoi continuare?"
+    IDS_SETUP_UNINSTALL_LOGOFF  "Per completare la disinstallazione, verrai disconnesso automaticamente da Windows.\n\nVuoi continuare?"
+    IDS_SETUP_UNINSTALL_RESTART "Riavvia il PC per completare la disinstallazione.\n\nVuoi riavviarlo ora?"
+    IDS_SETUP_UNINSTALL_FINISH  "Disinstallazione completata. Grazie per aver usato ExplorerPatcher."
+    IDS_SETUP_FAILED            "Si è verificato un errore durante un’operazione di manutenzione di ExplorerPatcher.\nÈ probabile che uno o più file di backup di un aggiornamento precedente siano ancora in uso. Sbloccare i file dovrebbe risolvere il problema.\n\nPassaggi per la risoluzione dei problemi:\n• Se la finestra ""Proprietà"" è aperta, chiudila e riaprila.\n• Termina e riavvia tutti i processi ""explorer.exe"".\n• Se hai registrato ExplorerPatcher come estensione della shell, il riavvio del PC dovrebbe risolvere il problema.\n• Se il problema persiste, riavvia il PC e riprova."
+END
