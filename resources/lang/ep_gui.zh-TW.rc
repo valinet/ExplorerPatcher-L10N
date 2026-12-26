@@ -85,6 +85,8 @@ BEGIN
     IDS_TB_ICONSIZE_1           "小"
     IDS_TB_ICONSIZE_0           "大 (預設)"
     IDS_TB_ALTIMPL_NOTICE       "關於 ExplorerPatcher 工作列實現的重要通知(網頁)"
+    IDS_TB_OPENFILELOCATION     "在工作列程式右鍵功能表中顯示開啟檔案位置"
+    IDS_TB_OPENFILELOCATION_ARKE "使用 Arke 檔案總管開啟"
 
     IDS_TRAY                    "系統通知區域"
 
